@@ -1,0 +1,112 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3839247768179377730
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8118162702052055285
+  },
+  "m_Name": "",
+  "useResources": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2888644134682164065
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4579994446325519209
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 165482830249585171
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3860322879043250747
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8873374370676509937
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5487574433542107365
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1362179251214083054
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8555281681667805282
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 119403740278316866
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1723165497256633491
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2454193243407331040
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8588150316621028799
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3320097611453253413
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8337663691642430280
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -194095145689405126
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1260935156975711486
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7323541099941853009
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5451361942730847626
+    }
+  ],
+  "areaViewType": 1,
+  "gridData": {
+    "m_FileID": 0,
+    "m_PathID": 2192283084310403865
+  },
+  "scrollMin": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "scrollMax": {
+    "x": 3378.0,
+    "y": 1600.0
+  },
+  "defaultPosition": {
+    "x": 1750.0,
+    "y": 785.0,
+    "z": 0.0
+  },
+  "multiScrollContentRoot": {
+    "m_FileID": 0,
+    "m_PathID": 6117712405826348495
+  },
+  "sideViewParam": {
+    "BaseLineY": 1141.0,
+    "ScaleRev": 0.0012499999720603228
+  }
+}

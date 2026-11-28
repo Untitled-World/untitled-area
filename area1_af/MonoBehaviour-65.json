@@ -1,0 +1,160 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1081689184262436579
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5560895065777963869
+  },
+  "m_Name": "",
+  "gizmoColor": {
+    "r": 1.0,
+    "g": 0.0,
+    "b": 0.9935297966003418,
+    "a": 1.0
+  },
+  "snippets": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1270201298891609538
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5101759536513099989
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1095455686234387455
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2930579856886372645
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6636197317100660746
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1491564791498096940
+    }
+  ],
+  "apperMobs": [
+    {
+      "character2dId": 75,
+      "costume2dGroupId": 2,
+      "weight": 1
+    },
+    {
+      "character2dId": 76,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 77,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 78,
+      "costume2dGroupId": 2,
+      "weight": 1
+    },
+    {
+      "character2dId": 79,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 80,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 81,
+      "costume2dGroupId": 2,
+      "weight": 1
+    },
+    {
+      "character2dId": 82,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 83,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 96,
+      "costume2dGroupId": 2,
+      "weight": 1
+    },
+    {
+      "character2dId": 97,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 98,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 99,
+      "costume2dGroupId": 2,
+      "weight": 1
+    },
+    {
+      "character2dId": 100,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 101,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 102,
+      "costume2dGroupId": 2,
+      "weight": 1
+    },
+    {
+      "character2dId": 103,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 104,
+      "costume2dGroupId": 2,
+      "weight": 5
+    },
+    {
+      "character2dId": 36,
+      "costume2dGroupId": 1,
+      "weight": 2
+    },
+    {
+      "character2dId": 38,
+      "costume2dGroupId": 1,
+      "weight": 2
+    },
+    {
+      "character2dId": 53,
+      "costume2dGroupId": 1,
+      "weight": 2
+    },
+    {
+      "character2dId": 88,
+      "costume2dGroupId": 1,
+      "weight": 2
+    }
+  ],
+  "initialMin": 2,
+  "initialMax": 5,
+  "spawnIntervalMin": 8.0,
+  "spawnIntervalMax": 15.0
+}

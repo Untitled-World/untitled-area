@@ -1,0 +1,68 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 9081631626373650805
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8118162702052055285
+  },
+  "m_Name": "",
+  "useResources": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6798500751849202884
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 901537023909815458
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1682901473986811125
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5861529128972648803
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1866360922521753991
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1855224852106428552
+    }
+  ],
+  "areaViewType": 1,
+  "gridData": {
+    "m_FileID": 0,
+    "m_PathID": 2413814705197332701
+  },
+  "scrollMin": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "scrollMax": {
+    "x": 6646.0,
+    "y": 1600.0
+  },
+  "defaultPosition": {
+    "x": 3923.0,
+    "y": 900.0,
+    "z": 0.0
+  },
+  "multiScrollContentRoot": {
+    "m_FileID": 0,
+    "m_PathID": -2873916160483449337
+  },
+  "sideViewParam": {
+    "BaseLineY": 1141.0,
+    "ScaleRev": 0.0017000000225380063
+  }
+}

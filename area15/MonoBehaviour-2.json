@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1419163333601252176
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7560227388285063454
+  },
+  "m_Name": "",
+  "iconType": 4,
+  "nextAreaId": 16,
+  "nextAreaCameraPosition": {
+    "x": 3923.0,
+    "y": 900.0,
+    "z": 0.0
+  },
+  "debugInstance": 0
+}

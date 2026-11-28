@@ -1,0 +1,136 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4294884178022318605
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5560895065777963869
+  },
+  "m_Name": "",
+  "gizmoColor": {
+    "r": 1.0,
+    "g": 0.0,
+    "b": 0.07980775833129883,
+    "a": 1.0
+  },
+  "snippets": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5047382251634671254
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4928108749751486576
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1217765409688908515
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5197861200870525489
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6244009920356969492
+    }
+  ],
+  "apperMobs": [
+    {
+      "character2dId": 33,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 34,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 36,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 37,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 39,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 40,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 42,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 43,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 45,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 46,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 48,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 49,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 51,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 52,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 53,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 54,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 55,
+      "costume2dGroupId": 1,
+      "weight": 5
+    },
+    {
+      "character2dId": 38,
+      "costume2dGroupId": 1,
+      "weight": 1
+    }
+  ],
+  "initialMin": 0,
+  "initialMax": 2,
+  "spawnIntervalMin": 10.0,
+  "spawnIntervalMax": 20.0
+}

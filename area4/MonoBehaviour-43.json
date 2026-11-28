@@ -1,0 +1,116 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4241966074953182294
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8118162702052055285
+  },
+  "m_Name": "",
+  "useResources": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 6323641884172786012
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 272848483359215807
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3726096867890468102
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2685145020701808772
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9054231310439630941
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -348997185205413695
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7686297633142294497
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2016202716991328911
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8940694927461733045
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8398169614358835039
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5090970226339506633
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6924426391886484782
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9126279778806625873
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2102992248158749275
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 154711700624183159
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 162518629266988665
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6632897976927352695
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6646477099759956585
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2393933790527487212
+    }
+  ],
+  "areaViewType": 1,
+  "gridData": {
+    "m_FileID": 0,
+    "m_PathID": 5360569403457359113
+  },
+  "scrollMin": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "scrollMax": {
+    "x": 3378.0,
+    "y": 1600.0
+  },
+  "defaultPosition": {
+    "x": 1750.0,
+    "y": 785.0,
+    "z": 0.0
+  },
+  "multiScrollContentRoot": {
+    "m_FileID": 0,
+    "m_PathID": 3984964073786721993
+  },
+  "sideViewParam": {
+    "BaseLineY": 1141.0,
+    "ScaleRev": 0.0012499999720603228
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8714688097245625197
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8911329534468269690
+  },
+  "m_Name": "",
+  "attachData": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "cellSize": {
+    "x": 46.0,
+    "y": 40.0
+  },
+  "cellRange": {
+    "x": 74,
+    "y": 52
+  },
+  "showCellPointInfo": 0
+}

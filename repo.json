@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-area",
+  "kind": "area",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-area/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-area/",
+  "status": "ready"
+}

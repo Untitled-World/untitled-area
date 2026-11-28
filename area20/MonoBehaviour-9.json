@@ -1,0 +1,128 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 9049852858035348147
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8118162702052055285
+  },
+  "m_Name": "",
+  "useResources": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8468760750420262489
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5256124939029732458
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1295318151959389085
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7532081112669542020
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3506242690528514396
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4422784485917915783
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7120324506954369693
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1507465269448237678
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -129989438838306582
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1507465269448237678
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1137363879709019439
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8288753308125306014
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7532081112669542020
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7854381557373937813
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5664081570730179606
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8420711304180088288
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1319580759744477200
+    }
+  ],
+  "areaViewType": 1,
+  "gridData": {
+    "m_FileID": 0,
+    "m_PathID": -387725118992721886
+  },
+  "scrollMin": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "scrollMax": {
+    "x": 3378.0,
+    "y": 1600.0
+  },
+  "defaultPosition": {
+    "x": 1689.0,
+    "y": 785.0,
+    "z": 0.0
+  },
+  "multiScrollContentRoot": {
+    "m_FileID": 0,
+    "m_PathID": -5345317543739815542
+  },
+  "sideViewParam": {
+    "BaseLineY": 1141.0,
+    "ScaleRev": 0.0017000000225380063
+  }
+}

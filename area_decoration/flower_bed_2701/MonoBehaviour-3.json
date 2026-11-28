@@ -1,0 +1,48 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4087882233971583005
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4790460324591020717
+  },
+  "m_Name": "",
+  "onClick": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "onClickDetail": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "onPointerDown": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "onPointerUp": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "onBeginDrag": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "onDrag": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "onEndDrag": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "enableDoubleClick": 0
+}
