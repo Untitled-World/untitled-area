@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2218110128351689397
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7903265220852746215
+  },
+  "m_Name": "",
+  "viewComponent": {
+    "m_FileID": 0,
+    "m_PathID": -8702876510322318709
+  },
+  "positionType": 1,
+  "buildCellPosition": {
+    "x": 58,
+    "y": 27
+  },
+  "objectGridSize": {
+    "x": 1,
+    "y": 1
+  },
+  "orderOffset": 0
+}

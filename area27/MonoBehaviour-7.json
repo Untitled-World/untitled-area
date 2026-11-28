@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 394740532933794228
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1363672118701395542
+  },
+  "m_Name": "",
+  "shopId": 13,
+  "debugInstance": 0,
+  "relatedObjects": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2200995940400610355
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7533089447042478972
+    }
+  ]
+}

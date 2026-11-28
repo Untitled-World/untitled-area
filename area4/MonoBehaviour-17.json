@@ -1,0 +1,16 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5316020214656474753
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1931299968018410674
+  },
+  "m_Name": "",
+  "duration": 5.0,
+  "directionVertical": 1,
+  "directionHorizontal": 4,
+  "overwriteAnimation": "B_default"
+}
