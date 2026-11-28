@@ -1,0 +1,33 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3584041622199663313
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 422926715056121546
+  },
+  "m_Name": "",
+  "pixcelSizeType": 0,
+  "pixcelSize": {
+    "x": 3319.0,
+    "y": 656.34521484375
+  },
+  "baseColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "multiplicationColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "groupSprites": [],
+  "defaultMaterial": 0,
+  "orderInLayer": 1600,
+  "orderInLayerOffset": 0
+}

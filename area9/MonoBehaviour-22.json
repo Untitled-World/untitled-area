@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7513810729077291554
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6106610787710147368
+  },
+  "m_Name": "",
+  "debugPrefab": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "positionType": 1,
+  "adjustPosition": 0,
+  "buildCellPosition": {
+    "x": 58,
+    "y": 25
+  },
+  "objectGridSize": {
+    "x": 1,
+    "y": 1
+  },
+  "orderOffset": 0,
+  "debugInstance": 0
+}
