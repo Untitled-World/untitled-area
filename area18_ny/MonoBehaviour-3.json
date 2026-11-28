@@ -1,0 +1,96 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3098531842569580371
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8118162702052055285
+  },
+  "m_Name": "",
+  "useResources": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8381144943935599004
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1251718327009759832
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8306297095148812035
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4212336804357498065
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1385605994832154682
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4215052747223810068
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8564028100470306852
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2526583568106639631
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8692980117299543240
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1494101582150007452
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -329348441369882074
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7182862398290426086
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9051140384660083291
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5655011075649365989
+    }
+  ],
+  "areaViewType": 1,
+  "gridData": {
+    "m_FileID": 0,
+    "m_PathID": -5720531133895121061
+  },
+  "scrollMin": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "scrollMax": {
+    "x": 3378.0,
+    "y": 1600.0
+  },
+  "defaultPosition": {
+    "x": 1689.0,
+    "y": 785.0,
+    "z": 0.0
+  },
+  "multiScrollContentRoot": {
+    "m_FileID": 0,
+    "m_PathID": -211687679108840594
+  },
+  "sideViewParam": {
+    "BaseLineY": 1141.0,
+    "ScaleRev": 0.0017000000225380063
+  }
+}

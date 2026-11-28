@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6240930966502794506
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2959119592187573811
+  },
+  "m_Name": "",
+  "UseBloom": 1,
+  "iteration": 4,
+  "threshold": 0.2290000021457672,
+  "softThreshold": 1.0,
+  "intensity": 3.240000009536743,
+  "debug": 0,
+  "isUpSample": 0,
+  "downSamplingDelta": 8.260000228881836,
+  "brightnessIntensity": 3.9100000858306885,
+  "bloomColor": {
+    "r": 0.4528301954269409,
+    "g": 0.4147707223892212,
+    "b": 0.3481666147708893,
+    "a": 1.0
+  },
+  "UseVignette": 1,
+  "vignettePower": 0.4169999957084656,
+  "vignetteTop": 0.0,
+  "vignetteBottom": 0.7540000081062317,
+  "vignetteColor": {
+    "r": 0.6690993309020996,
+    "g": 0.7924528121948242,
+    "b": 0.7122251391410828,
+    "a": 1.0
+  }
+}
