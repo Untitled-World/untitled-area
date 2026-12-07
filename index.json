@@ -3,7 +3,7 @@
   "name": "untitled-area",
   "kind": "area",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T14:10:32.906118+00:00",
+  "updatedAt": "2026-12-08T01:58:37.845118+09:00",
   "bundleCount": 48,
   "fileCount": 2939,
   "totalBytes": 401447459,
@@ -6713,12 +6713,13 @@
       "height": 512
     },
     {
-      "path": "area15/MonoBehaviour.json",
+      "path": "area15/AreaDataController.json",
       "bundleName": "area/area15",
       "sha256": "244a90b2add1723e6b983c3e3fe732147e8f09a4d2f5ea2aa7676ce81ce9060d",
       "size": 1161,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
       "path": "area15/tex_common_01.png",
@@ -6777,12 +6778,13 @@
       "height": 512
     },
     {
-      "path": "area15/MonoBehaviour-2.json",
+      "path": "area15/AreaIconAreaChange.json",
       "bundleName": "area/area15",
       "sha256": "29c5e21889f620b195ee42e63755f4e93888bbb28449e8cbf723d24a8cfcccb7",
       "size": 332,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area15/Default-ParticleSystem.png",
@@ -6801,20 +6803,22 @@
       "height": 126
     },
     {
-      "path": "area16/MonoBehaviour.json",
+      "path": "area16/AreaSpriteRenderer.json",
       "bundleName": "area/area16",
       "sha256": "f367813f7f9d99007e6a634e9f0e52e4aea46cc653999fecd946a7febacc2d76",
       "size": 528,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
-      "path": "area16/MonoBehaviour-2.json",
+      "path": "area16/AreaObjectStatic.json",
       "bundleName": "area/area16",
       "sha256": "d5237fa9af0bc6bda332fce97e76d9967e2a572e7b8da20e1f1b15c20705b353",
       "size": 420,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area16/tex_ui_common_03.png",
@@ -6865,12 +6869,13 @@
       "height": 126
     },
     {
-      "path": "area16/MonoBehaviour-3.json",
+      "path": "area16/AreaIconAreaChange.json",
       "bundleName": "area/area16",
       "sha256": "679983a43e5b70e6bfd5239255d40ea75bf987a8588c4e69cad5d3a5c06af582",
       "size": 332,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
       "path": "area16/tex_ui_common_03-2.png",
@@ -6897,12 +6902,13 @@
       "height": 256
     },
     {
-      "path": "area16/MonoBehaviour-4.json",
+      "path": "area16/AreaObjectStaticView.json",
       "bundleName": "area/area16",
       "sha256": "7892050bf29b2792ae7a015ae8efc0a1242370c5be75794b285b3f421194b3ae",
       "size": 278,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area16/Default-ParticleSystem.png",
@@ -6913,12 +6919,13 @@
       "height": 64
     },
     {
-      "path": "area16/MonoBehaviour-5.json",
+      "path": "area16/AreaDataController.json",
       "bundleName": "area/area16",
       "sha256": "461a4aeb4f04a2965701941c394b8d17ab7c6b3f7005e3f673d0f23a4c40aa2c",
       "size": 1159,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-5"
     },
     {
       "path": "area16/tex_common_01.png",
@@ -6977,12 +6984,13 @@
       "height": 111
     },
     {
-      "path": "area17/MonoBehaviour.json",
+      "path": "area17/AreaDataController.json",
       "bundleName": "area/area17",
       "sha256": "50f9176c8dca1d92360f1c9db3611f930af07494a9ce3d4b1ee5c379bdd3b0fb",
       "size": 2115,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
       "path": "area17/tex_common_01.png",
@@ -7057,12 +7065,13 @@
       "height": 895
     },
     {
-      "path": "area17/MonoBehaviour-2.json",
+      "path": "area17/AreaObjectWorldTree.json",
       "bundleName": "area/area17",
       "sha256": "ea2180c84c0a1749bfe56c52bfbf11aa9f5abf9a5f4359d8b1910030f5c407cb",
       "size": 444,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area17/tex_cloud.png",
@@ -7073,12 +7082,13 @@
       "height": 2048
     },
     {
-      "path": "area17/MonoBehaviour-3.json",
+      "path": "area17/AreaIconAreaChange.json",
       "bundleName": "area/area17",
       "sha256": "6e3ffdc71bd2b5b6690a05033d89d806323c75a3ebbc7fb1cc8d31eb1dbae30f",
       "size": 325,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
       "path": "area17/Default-ParticleSystem.png",
@@ -7225,12 +7235,13 @@
       "height": 512
     },
     {
-      "path": "area17_ny/MonoBehaviour.json",
+      "path": "area17_ny/AreaDataController.json",
       "bundleName": "area/area17_ny",
       "sha256": "0700b8cc2ef3f7d3c7a2adbeaf546f8688e982470dcb6e75a5cffb18c804cc8b",
       "size": 2264,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
       "path": "area17_ny/station.png",
@@ -7273,12 +7284,13 @@
       "height": 895
     },
     {
-      "path": "area17_ny/MonoBehaviour-2.json",
+      "path": "area17_ny/AreaIconAreaChange.json",
       "bundleName": "area/area17_ny",
       "sha256": "b5855f1f51d7ff86b43de92b72eab619f686eaf39c9cb8ecdf15fc988cab6576",
       "size": 326,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area17_ny/tex_sekaiEffect_newyear01.png",
@@ -7289,12 +7301,13 @@
       "height": 512
     },
     {
-      "path": "area17_ny/MonoBehaviour-3.json",
+      "path": "area17_ny/AreaObjectWorldTree.json",
       "bundleName": "area/area17_ny",
       "sha256": "ff80c330653ce4d0e18cb9fc7fa55b3fb5165b20fac0f164e40cfa21423abf01",
       "size": 444,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
       "path": "area17_ny/Default-ParticleSystem.png",
@@ -7417,12 +7430,13 @@
       "height": 970
     },
     {
-      "path": "area18/MonoBehaviour.json",
+      "path": "area18/AreaObjectStaticView.json",
       "bundleName": "area/area18",
       "sha256": "49686ebb080c91ebd0ec13147ba288830e94308e136b2fc416992d33611944fc",
       "size": 276,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
       "path": "area18/stage-2.png",
@@ -7433,12 +7447,13 @@
       "height": 970
     },
     {
-      "path": "area18/MonoBehaviour-2.json",
+      "path": "area18/AreaGridCreator.json",
       "bundleName": "area/area18",
       "sha256": "690b7c70d84d3a2bb1b7eb0267211b234e9434dcc704f907a4bfb4e823c41528",
       "size": 376,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area18/tex_ui_common_03.png",
@@ -7473,28 +7488,31 @@
       "height": 59
     },
     {
-      "path": "area18/MonoBehaviour-3.json",
+      "path": "area18/AreaIconAreaChange.json",
       "bundleName": "area/area18",
       "sha256": "d351edd821c8800126667175bfba8d55e23326c0bb86893bcabd2fad7f0fbcce",
       "size": 327,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
-      "path": "area18/MonoBehaviour-4.json",
+      "path": "area18/AreaObjectStatic.json",
       "bundleName": "area/area18",
       "sha256": "178c9147a95508fd5fff95fcdea60b058c83148be5c2ad846df061d0c8757a43",
       "size": 421,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
-      "path": "area18/MonoBehaviour-5.json",
+      "path": "area18/AreaObjectWorldTree.json",
       "bundleName": "area/area18",
       "sha256": "b7e16ff0eccf06fc0c831e8670469c781a596efee03a05eeef9c9ccb6b0db360",
       "size": 445,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-5"
     },
     {
       "path": "area18/area18GridData.json",
@@ -7537,12 +7555,13 @@
       "height": 580
     },
     {
-      "path": "area18/MonoBehaviour-6.json",
+      "path": "area18/AreaDataController.json",
       "bundleName": "area/area18",
       "sha256": "affca3ac636507d40dc3d56620bce1cc28478710a4661a105d74677023c386af",
       "size": 1538,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-6"
     },
     {
       "path": "area18/tree.png",
@@ -7577,12 +7596,13 @@
       "height": 580
     },
     {
-      "path": "area18_ny/MonoBehaviour.json",
+      "path": "area18_ny/AreaIconAreaChange.json",
       "bundleName": "area/area18_ny",
       "sha256": "96278ded1f9caddd4ec2e495a56366d3b9b27f6babb36a89d9ea9769d80e854b",
       "size": 326,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
       "path": "area18_ny/area18_ny.json",
@@ -7617,12 +7637,13 @@
       "height": 580
     },
     {
-      "path": "area18_ny/MonoBehaviour-2.json",
+      "path": "area18_ny/AreaGridCreator.json",
       "bundleName": "area/area18_ny",
       "sha256": "2f703bfab78226e2a5a991ee0d868a2870309dd9045da8e5c517620c451860f4",
       "size": 376,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area18_ny/building.png",
@@ -7641,12 +7662,13 @@
       "height": 497
     },
     {
-      "path": "area18_ny/MonoBehaviour-3.json",
+      "path": "area18_ny/AreaDataController.json",
       "bundleName": "area/area18_ny",
       "sha256": "d8e8d81f5d66bf71227b0aa258573cb231c0b76419fab01d85eb228b0483667a",
       "size": 1684,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
       "path": "area18_ny/building-2.png",
@@ -7673,12 +7695,13 @@
       "height": 256
     },
     {
-      "path": "area18_ny/MonoBehaviour-4.json",
+      "path": "area18_ny/AreaObjectStatic.json",
       "bundleName": "area/area18_ny",
       "sha256": "56726f7838b7b5c6c0549e0043b2670070303a3b45ed331c3a274d4e9e47ff56",
       "size": 420,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area18_ny/tex_cloud.png",
@@ -7713,12 +7736,13 @@
       "height": 970
     },
     {
-      "path": "area18_ny/MonoBehaviour-5.json",
+      "path": "area18_ny/AreaObjectStaticView.json",
       "bundleName": "area/area18_ny",
       "sha256": "dceab7c280523934505d34bbd233cd13cab3d473dcfb51a5f645abca30674e4d",
       "size": 278,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-5"
     },
     {
       "path": "area18_ny/tex_sekai_Effect_01.png",
@@ -7753,12 +7777,13 @@
       "height": 54
     },
     {
-      "path": "area18_ny/MonoBehaviour-6.json",
+      "path": "area18_ny/AreaObjectWorldTree.json",
       "bundleName": "area/area18_ny",
       "sha256": "4fb6851072f5e3377c52ea5e37d54d44bd19b6f46adaeb04e67761409d20a168",
       "size": 444,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-6"
     },
     {
       "path": "area18_ny/tex_sekaiEffect_newyear01.png",
@@ -7777,12 +7802,13 @@
       "height": null
     },
     {
-      "path": "area19/MonoBehaviour-2.json",
+      "path": "area19/AreaIconAreaChange.json",
       "bundleName": "area/area19",
       "sha256": "0f835595bc883fc3c569e0d6e9f7e203d5965918f3addf0c2a4ce0804481c482",
       "size": 326,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area19/sky.png",
@@ -7801,28 +7827,31 @@
       "height": 1727
     },
     {
-      "path": "area19/MonoBehaviour-3.json",
+      "path": "area19/AreaObjectStatic.json",
       "bundleName": "area/area19",
       "sha256": "143f7f23b18f666c3d028d924835715527b24d02bb51da40367077263497f614",
       "size": 420,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
-      "path": "area19/MonoBehaviour-4.json",
+      "path": "area19/AreaObjectWorldTree.json",
       "bundleName": "area/area19",
       "sha256": "2577892e206e2163309f990231db35edafb8c1257383a57fe3a4a7605781c188",
       "size": 445,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
-      "path": "area19/MonoBehaviour-5.json",
+      "path": "area19/AreaGridCreator.json",
       "bundleName": "area/area19",
       "sha256": "2b99adeb2400b5a22be4f214ebf6ca35fb259da4353f14af5b7e9a1de0b82e34",
       "size": 376,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-5"
     },
     {
       "path": "area19/bg.png",
@@ -7897,28 +7926,31 @@
       "height": 512
     },
     {
-      "path": "area19/MonoBehaviour-7.json",
+      "path": "area19/AreaObjectStaticView.json",
       "bundleName": "area/area19",
       "sha256": "d75bc84f63e028644def0951d5d67f1bc33063a98dc145106b7453f361fba837",
       "size": 278,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-7"
     },
     {
-      "path": "area19/MonoBehaviour-8.json",
+      "path": "area19/AreaDataController.json",
       "bundleName": "area/area19",
       "sha256": "3530e52e3c98bd0ec12d441db3e9ac30c1f20bf628548109221b52064534da94",
       "size": 1303,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-8"
     },
     {
-      "path": "area19/MonoBehaviour-9.json",
+      "path": "area19/AreaSpriteRenderer.json",
       "bundleName": "area/area19",
       "sha256": "0fa27088a6975a6cc25dee6b1cf425c11d4392643785db0aefbb891ba73833ff",
       "size": 528,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-9"
     },
     {
       "path": "area19/tex_common_02.png",
@@ -7969,12 +8001,13 @@
       "height": 970
     },
     {
-      "path": "area19_ny/MonoBehaviour.json",
+      "path": "area19_ny/AreaDataController.json",
       "bundleName": "area/area19_ny",
       "sha256": "fc1890c80c3eb69a5978a9152f05cfa85ffe42d9c34dc4fc1f5aad4ae17f81fd",
       "size": 1737,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
       "path": "area19_ny/MonoBehaviour-2.json",
@@ -7985,20 +8018,22 @@
       "height": null
     },
     {
-      "path": "area19_ny/MonoBehaviour-3.json",
+      "path": "area19_ny/AreaIconAreaChange.json",
       "bundleName": "area/area19_ny",
       "sha256": "ac9a6330fc257a5d7038eff52b74cb1063180c6539a901dd8731a2399315d12d",
       "size": 326,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
-      "path": "area19_ny/MonoBehaviour-4.json",
+      "path": "area19_ny/AreaObjectStaticView.json",
       "bundleName": "area/area19_ny",
       "sha256": "d2b13ddc9fe07d9646a35f07aaeb161b1bbbdc3aa8521a1f6bdc47bd6e7d6405",
       "size": 276,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area19_ny/sky.png",
@@ -8081,12 +8116,13 @@
       "height": 256
     },
     {
-      "path": "area19_ny/MonoBehaviour-6.json",
+      "path": "area19_ny/AreaObjectStatic.json",
       "bundleName": "area/area19_ny",
       "sha256": "c198077d13a06c7fb5f85130364ff49ffa78d0fc5206633a338a0fa57f2c0795",
       "size": 422,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-6"
     },
     {
       "path": "area19_ny/tex_ui_common_03-2.png",
@@ -8113,12 +8149,13 @@
       "height": 970
     },
     {
-      "path": "area19_ny/MonoBehaviour-7.json",
+      "path": "area19_ny/AreaObjectWorldTree.json",
       "bundleName": "area/area19_ny",
       "sha256": "811a47df207a381874feb3adb16749332ae5919e92f5c60b41511cc58896e20e",
       "size": 444,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-7"
     },
     {
       "path": "area19_ny/sky-2.png",
@@ -8145,20 +8182,22 @@
       "height": 64
     },
     {
-      "path": "area19_ny/MonoBehaviour-8.json",
+      "path": "area19_ny/AreaGridCreator.json",
       "bundleName": "area/area19_ny",
       "sha256": "5c3127228b140d7c0e763fc77773f8a9f9e5e64a89781bbe869169acf47aed37",
       "size": 375,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-8"
     },
     {
-      "path": "area19_ny/MonoBehaviour-9.json",
+      "path": "area19_ny/AreaSpriteRenderer.json",
       "bundleName": "area/area19_ny",
       "sha256": "620219274dfe4388eb9b7534e6e4f31f9550eab6e8a5529c363ac77d1dc5938e",
       "size": 527,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-9"
     },
     {
       "path": "area19_ny/tex_sekaiEffect_newyear01.png",
@@ -9233,12 +9272,13 @@
       "height": 205
     },
     {
-      "path": "area1_af/MonoBehaviour-25.json",
+      "path": "area1_af/AreaCameraPostParamater.json",
       "bundleName": "area/area1_af",
       "sha256": "45945e590504e549f9512d1a0179466666a501098b7e9be7ccf1f93f9eba1e9b",
       "size": 812,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-25"
     },
     {
       "path": "area1_af/tex_area_sighnage01_10-3.png",
@@ -9353,12 +9393,13 @@
       "height": 205
     },
     {
-      "path": "area1_af/MonoBehaviour-27.json",
+      "path": "area1_af/AreaIconAdReward.json",
       "bundleName": "area/area1_af",
       "sha256": "3db124af89f1b92c38a50620f21e90311c4e2ffa31f0e5763c85c7d37f73d73e",
       "size": 215,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-27"
     },
     {
       "path": "area1_af/tex_area_sighnage01_22-4.png",
@@ -10385,12 +10426,13 @@
       "height": 602
     },
     {
-      "path": "area1_af/MonoBehaviour-48.json",
+      "path": "area1_af/AreaObjectStatic.json",
       "bundleName": "area/area1_af",
       "sha256": "f5363fb09e1c64f32b39803e8cf37a1e5c6872b22e72bd5c806fce2e8f1f62da",
       "size": 421,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-48"
     },
     {
       "path": "area1_af/tex_area_sighnage01_19-8.png",
@@ -11769,12 +11811,13 @@
       "height": null
     },
     {
-      "path": "area1_af/MonoBehaviour-86.json",
+      "path": "area1_af/AreaDataController.json",
       "bundleName": "area/area1_af",
       "sha256": "bb8c6be56f33193a05b8e0cd2880e022ac3850338dfbc6d2002f97d301c7636d",
       "size": 4212,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-86"
     },
     {
       "path": "area1_af/tex_area_sighnage01_9-10.png",
@@ -12433,12 +12476,13 @@
       "height": 1024
     },
     {
-      "path": "area1_af/MonoBehaviour-97.json",
+      "path": "area1_af/AreaObjectStaticView.json",
       "bundleName": "area/area1_af",
       "sha256": "ea9423bd3d59f815d090596a234918de38fcd7f18826e0d16d6d10ad199455b9",
       "size": 276,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-97"
     },
     {
       "path": "area1_af/tex_area_sighnage01_22-15.png",
@@ -12873,12 +12917,13 @@
       "height": null
     },
     {
-      "path": "area2/MonoBehaviour-13.json",
+      "path": "area2/AreaDataController.json",
       "bundleName": "area/area2",
       "sha256": "c2f7dc5a116cb783371a334cc4fbc1861cdc65e2b2d95a1ded8e43b97f9c8459",
       "size": 1398,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-13"
     },
     {
       "path": "area2/MonoBehaviour-14.json",
@@ -12905,12 +12950,13 @@
       "height": null
     },
     {
-      "path": "area2/MonoBehaviour-16.json",
+      "path": "area2/AreaObjectStaticView.json",
       "bundleName": "area/area2",
       "sha256": "532d187b5e1f4c5ac14e02495b9e04c8f3dec19cc0591c3789685cf444b35137",
       "size": 276,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-16"
     },
     {
       "path": "area2/MonoBehaviour-17.json",
@@ -13017,12 +13063,13 @@
       "height": null
     },
     {
-      "path": "area2/MonoBehaviour-29.json",
+      "path": "area2/AreaObjectStatic.json",
       "bundleName": "area/area2",
       "sha256": "b4d16e08f91e1b958a66ecefdf0d109963912ef053020b10ca1efc7320483934",
       "size": 421,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-29"
     },
     {
       "path": "area2/MonoBehaviour-30.json",
@@ -13033,12 +13080,13 @@
       "height": null
     },
     {
-      "path": "area2/MonoBehaviour-31.json",
+      "path": "area2/AreaCameraPostParamater.json",
       "bundleName": "area/area2",
       "sha256": "d710ec572085c6f3672786f659313d0364cd1f28b1ea6caee28f1ebd76bed093",
       "size": 813,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-31"
     },
     {
       "path": "area2/tex_ui_common_03.png",
@@ -13049,12 +13097,13 @@
       "height": 512
     },
     {
-      "path": "area2/MonoBehaviour-32.json",
+      "path": "area2/AreaSpriteRenderer.json",
       "bundleName": "area/area2",
       "sha256": "89d1a9715aaef7d5be4f57c2ebe23704effae9f2d8252def8380e39b8cd50361",
       "size": 529,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-32"
     },
     {
       "path": "area2/MonoBehaviour-33.json",
@@ -13329,20 +13378,22 @@
       "height": 207
     },
     {
-      "path": "area20/MonoBehaviour-3.json",
+      "path": "area20/AreaObjectWorldTree.json",
       "bundleName": "area/area20",
       "sha256": "560a8829ee03aa76781ea4539cc259bc02f8655c5923492e1492c09214ad0e60",
       "size": 445,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
-      "path": "area20/MonoBehaviour-4.json",
+      "path": "area20/AreaGridCreator.json",
       "bundleName": "area/area20",
       "sha256": "7947f03239be2acb18a9f9283bbe27f3a5df4185e48b8e2dbf03ac41f5d0f029",
       "size": 375,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area20/tex_smoke-2.png",
@@ -13505,20 +13556,22 @@
       "height": 740
     },
     {
-      "path": "area20/MonoBehaviour-8.json",
+      "path": "area20/AreaIconAreaChange.json",
       "bundleName": "area/area20",
       "sha256": "a53ba1d6b700495405e438164b2baa60b8941f833ce069833850c7895eb8ab10",
       "size": 326,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-8"
     },
     {
-      "path": "area20/MonoBehaviour-9.json",
+      "path": "area20/AreaDataController.json",
       "bundleName": "area/area20",
       "sha256": "e431aa914a3c733ec702c3f8732fcaac41003c5645534cb46170a81961b2fecd",
       "size": 2172,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-9"
     },
     {
       "path": "area20/tex_common_01.png",
@@ -13673,12 +13726,13 @@
       "height": 740
     },
     {
-      "path": "area20_ny/MonoBehaviour-2.json",
+      "path": "area20_ny/AreaIconAreaChange.json",
       "bundleName": "area/area20_ny",
       "sha256": "9976fd9a0564a7b209b27b80b56ceef64c9e7bf998bda79580edfc396eacef19",
       "size": 327,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area20_ny/ground.png",
@@ -13753,12 +13807,13 @@
       "height": 490
     },
     {
-      "path": "area20_ny/MonoBehaviour-4.json",
+      "path": "area20_ny/AreaDataController.json",
       "bundleName": "area/area20_ny",
       "sha256": "03086ec4fb27cc0b6a6639594d570c28430cce157a03311a97ab381e24251921",
       "size": 2456,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area20_ny/MonoBehaviour-5.json",
@@ -13865,12 +13920,13 @@
       "height": 177
     },
     {
-      "path": "area20_ny/MonoBehaviour-7.json",
+      "path": "area20_ny/AreaObjectWorldTree.json",
       "bundleName": "area/area20_ny",
       "sha256": "325cd47e29a0351aaf3ba73a9b38eee93784cd923cee8cf21ca99996be026369",
       "size": 444,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-7"
     },
     {
       "path": "area20_ny/MonoBehaviour-8.json",
@@ -13913,12 +13969,13 @@
       "height": 806
     },
     {
-      "path": "area20_ny/MonoBehaviour-9.json",
+      "path": "area20_ny/AreaGridCreator.json",
       "bundleName": "area/area20_ny",
       "sha256": "21ba0275389644427bb58f55618b99907ccab8c3c33fde56d17be81d858955c1",
       "size": 376,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-9"
     },
     {
       "path": "area20_ny/planter_bg.png",
@@ -14065,12 +14122,13 @@
       "height": 1388
     },
     {
-      "path": "area21/MonoBehaviour-2.json",
+      "path": "area21/AreaDataController.json",
       "bundleName": "area/area21",
       "sha256": "32dec35a79ed33b41e6264b35aec54646eaed6501b9bb6f46504a88fd5f3061c",
       "size": 1176,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area21/bg-2.png",
@@ -14121,12 +14179,13 @@
       "height": 128
     },
     {
-      "path": "area21/MonoBehaviour-4.json",
+      "path": "area21/AreaIconAreaChange.json",
       "bundleName": "area/area21",
       "sha256": "2981261319c88c81500f0d4d5ebbae0828008ffd136efbb9b4410880ec5d295c",
       "size": 328,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area21/tex_common_tri_01.png",
@@ -14201,12 +14260,13 @@
       "height": 232
     },
     {
-      "path": "area21/MonoBehaviour-7.json",
+      "path": "area21/AreaGridCreator.json",
       "bundleName": "area/area21",
       "sha256": "a95cf12353b4aea5edd1f6e808b351a4d5f108badf3bfbac9384826c91ac2a61",
       "size": 375,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-7"
     },
     {
       "path": "area21/tex_sekai_01-2.png",
@@ -14233,12 +14293,13 @@
       "height": 512
     },
     {
-      "path": "area21/MonoBehaviour-8.json",
+      "path": "area21/AreaObjectWorldTree.json",
       "bundleName": "area/area21",
       "sha256": "214566c84236e1a3dc348f207febe63e01ee7e6abdd2f49dd15d9c05c17531ec",
       "size": 445,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-8"
     },
     {
       "path": "area21/MonoBehaviour-9.json",
@@ -14321,12 +14382,13 @@
       "height": 1388
     },
     {
-      "path": "area21_ny/MonoBehaviour-3.json",
+      "path": "area21_ny/AreaDataController.json",
       "bundleName": "area/area21_ny",
       "sha256": "144f6b317e99a1b90b560e17904f37123b3e7df44853034f29050427e50d59b7",
       "size": 1319,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
       "path": "area21_ny/tree.png",
@@ -14417,12 +14479,13 @@
       "height": 232
     },
     {
-      "path": "area21_ny/MonoBehaviour-8.json",
+      "path": "area21_ny/AreaGridCreator.json",
       "bundleName": "area/area21_ny",
       "sha256": "ec381f9e2c473296b28fdd617935aca490c7d50111c8fb96d5973b7777eb939d",
       "size": 375,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-8"
     },
     {
       "path": "area21_ny/bg.png",
@@ -14497,12 +14560,13 @@
       "height": 970
     },
     {
-      "path": "area21_ny/MonoBehaviour-9.json",
+      "path": "area21_ny/AreaObjectWorldTree.json",
       "bundleName": "area/area21_ny",
       "sha256": "4c804b7b411fdf89ce7cc6a1d6d5285805bb0182f3fc19040054f9b413ae8220",
       "size": 445,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-9"
     },
     {
       "path": "area21_ny/cloudback-2.png",
@@ -14529,12 +14593,13 @@
       "height": 512
     },
     {
-      "path": "area21_ny/MonoBehaviour-10.json",
+      "path": "area21_ny/AreaIconAreaChange.json",
       "bundleName": "area/area21_ny",
       "sha256": "65287b20883c4039f282d400a43268ca5abcd5b828a5de7aa0d861025fa54c79",
       "size": 328,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-10"
     },
     {
       "path": "area21_ny/GridData.json",
@@ -14665,12 +14730,13 @@
       "height": null
     },
     {
-      "path": "area22/MonoBehaviour-6.json",
+      "path": "area22/AreaObjectStaticView.json",
       "bundleName": "area/area22",
       "sha256": "c1c705d1ea2d53b789600b2bab55e36246e2fd0465b45f6da64ae2d9e1aca786",
       "size": 276,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-6"
     },
     {
       "path": "area22/MonoBehaviour-7.json",
@@ -14689,20 +14755,22 @@
       "height": 386
     },
     {
-      "path": "area22/MonoBehaviour-8.json",
+      "path": "area22/AreaSpriteRenderer.json",
       "bundleName": "area/area22",
       "sha256": "7836b758aa5111c1ed47b7d23341e1a811fa2ae66932ac55431eceb8f342b4ab",
       "size": 527,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-8"
     },
     {
-      "path": "area22/MonoBehaviour-9.json",
+      "path": "area22/AreaCameraPostParamater.json",
       "bundleName": "area/area22",
       "sha256": "2fa19282e1d1e0ff1b34b6405552750649a4e58bf789f20afaeb9b0f93c06e5f",
       "size": 769,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-9"
     },
     {
       "path": "area22/gate.png",
@@ -14881,12 +14949,13 @@
       "height": 499
     },
     {
-      "path": "area22/MonoBehaviour-13.json",
+      "path": "area22/AreaObjectStatic.json",
       "bundleName": "area/area22",
       "sha256": "a0323b114b3e9932496156460deb038bd46adb9e496c15c9c5a0b95f756eae32",
       "size": 420,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-13"
     },
     {
       "path": "area22/tree.png",
@@ -14929,12 +14998,13 @@
       "height": 512
     },
     {
-      "path": "area22/MonoBehaviour-15.json",
+      "path": "area22/AreaDataController.json",
       "bundleName": "area/area22",
       "sha256": "b9cb7a41bb65db323877c416a1e36a90929adf314dd233089a0bc2d01289898a",
       "size": 1611,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-15"
     },
     {
       "path": "area22/CloudMap-2.png",
@@ -15073,12 +15143,13 @@
       "height": null
     },
     {
-      "path": "area22/MonoBehaviour-19.json",
+      "path": "area22/AreaGridCreator.json",
       "bundleName": "area/area22",
       "sha256": "1f70eb11af6aeab4b3aac264550637650ed56292d95cb29bc97708a22e42bafc",
       "size": 375,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-19"
     },
     {
       "path": "area22/sky-2.png",
@@ -15105,12 +15176,13 @@
       "height": 128
     },
     {
-      "path": "area23/MonoBehaviour.json",
+      "path": "area23/AreaDataController.json",
       "bundleName": "area/area23",
       "sha256": "643703754a6e88ff24d67012f42a248c28100d193fab6ce40ddaa3934b520fff",
       "size": 1641,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
       "path": "area23/tex_smoke.png",
@@ -15249,12 +15321,13 @@
       "height": null
     },
     {
-      "path": "area24/MonoBehaviour.json",
+      "path": "area24/AreaDataController.json",
       "bundleName": "area/area24",
       "sha256": "e09256d0aa08b321d38d28617bb586bdaf0789cf3bd31f036d8499195cc4a45e",
       "size": 1644,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
       "path": "area24/tex_mikudayo_kira_negi_01.png",
@@ -15457,20 +15530,22 @@
       "height": 512
     },
     {
-      "path": "area25/MonoBehaviour.json",
+      "path": "area25/AreaDataController.json",
       "bundleName": "area/area25",
       "sha256": "d8e609447976e64711f09eb5c63f4d47a664f1c9756c6f0f3b3e9ce89acbb0a8",
       "size": 960,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
-      "path": "area25/MonoBehaviour-2.json",
+      "path": "area25/AreaObjectStatic.json",
       "bundleName": "area/area25",
       "sha256": "a4f7d732d588ddda2d023a2ac72b3eaf6d23e04c476f39ac68285f27d28dde4a",
       "size": 420,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area25/bg.png",
@@ -15489,12 +15564,13 @@
       "height": null
     },
     {
-      "path": "area25/MonoBehaviour-3.json",
+      "path": "area25/AreaObjectStaticView.json",
       "bundleName": "area/area25",
       "sha256": "75d5f0d63966ba6f01dcd7532f3e50512db71173e1b3d4ba82ae0146b7d65f4e",
       "size": 278,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
       "path": "area25/tex_common_tri_01.png",
@@ -15529,12 +15605,13 @@
       "height": 858
     },
     {
-      "path": "area25/MonoBehaviour-4.json",
+      "path": "area25/AreaSpriteRenderer.json",
       "bundleName": "area/area25",
       "sha256": "3b09f4807eac41e47e84f2e25971e331b70ecda6b6cbb40255c2a1aa156543e3",
       "size": 539,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area26/tex_ui_common_03.png",
@@ -15553,12 +15630,13 @@
       "height": 713
     },
     {
-      "path": "area26/MonoBehaviour.json",
+      "path": "area26/AreaObjectStatic.json",
       "bundleName": "area/area26",
       "sha256": "073befa8f366f7cdb1adae7eb6460e9b22dfa642d17fcc317d44408cf06ee5b2",
       "size": 421,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
       "path": "area26/sky.png",
@@ -15585,20 +15663,22 @@
       "height": 256
     },
     {
-      "path": "area26/MonoBehaviour-2.json",
+      "path": "area26/AreaDataController.json",
       "bundleName": "area/area26",
       "sha256": "12fdc34675ccf49e13d6acc740d606953bc0e50ff89ad646fd7fb23fd0584e6a",
       "size": 1469,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
-      "path": "area26/MonoBehaviour-3.json",
+      "path": "area26/AreaObjectStaticView.json",
       "bundleName": "area/area26",
       "sha256": "3ca33121aef112d92fca801e7987457e26e9b63f414d85789447c64544e2d45b",
       "size": 274,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
       "path": "area26/tex_cloud.png",
@@ -15641,12 +15721,13 @@
       "height": null
     },
     {
-      "path": "area26/MonoBehaviour-4.json",
+      "path": "area26/PanoramaAreaMultiScroller.json",
       "bundleName": "area/area26",
       "sha256": "f4c9c59d5fdcfaa2c7cbe7431142224d55bb829598e18c16dba5c6d301e7ca3e",
       "size": 261,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area26/planter-2.png",
@@ -15737,12 +15818,13 @@
       "height": 970
     },
     {
-      "path": "area27/MonoBehaviour-3.json",
+      "path": "area27/AreaObjectAreaDecoration.json",
       "bundleName": "area/area27",
       "sha256": "a36b2d1cf113e263f2eb78afb1ab3d93c8afad47c9f66c34147cd519deb32589",
       "size": 445,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
       "path": "area27/MonoBehaviour-4.json",
@@ -15785,12 +15867,13 @@
       "height": 512
     },
     {
-      "path": "area27/MonoBehaviour-7.json",
+      "path": "area27/AreaIconShop.json",
       "bundleName": "area/area27",
       "sha256": "2ee2ad0f1b013ada45ca09c471c631748fdcbb3ec438240f8019417c29d4d484",
       "size": 401,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-7"
     },
     {
       "path": "area27/tex_cloud_02.png",
@@ -15801,12 +15884,13 @@
       "height": 2048
     },
     {
-      "path": "area27/MonoBehaviour-8.json",
+      "path": "area27/AreaObjectWorldTree.json",
       "bundleName": "area/area27",
       "sha256": "0d68cf74d49f35b26c73e487b4b7fefc18c264c62d20f722a19abb3c919d7a5c",
       "size": 444,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-8"
     },
     {
       "path": "area27/tex_cloud_01.png",
@@ -15833,12 +15917,13 @@
       "height": 128
     },
     {
-      "path": "area27/MonoBehaviour-9.json",
+      "path": "area27/AreaDataController.json",
       "bundleName": "area/area27",
       "sha256": "c6d390102a5a5a79d34c18068edd4b952b55012b1b8d80b97ddca9c3b7478258",
       "size": 1463,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-9"
     },
     {
       "path": "area27/MonoBehaviour-10.json",
@@ -15873,12 +15958,13 @@
       "height": null
     },
     {
-      "path": "area28/MonoBehaviour.json",
+      "path": "area28/AreaObjectStaticView.json",
       "bundleName": "area/area28",
       "sha256": "799ef2ffff048a9ad43cd64a6bc1cedcb2b8853932e37bd920e8fb6c992e0d84",
       "size": 278,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
       "path": "area28/house.png",
@@ -15921,12 +16007,13 @@
       "height": 537
     },
     {
-      "path": "area28/MonoBehaviour-2.json",
+      "path": "area28/AreaDataController.json",
       "bundleName": "area/area28",
       "sha256": "d0d46672ad15918e3d457e70dcdff52bfebcac2d54732ccc7d19bb4c2c4810b9",
       "size": 1644,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area28/tex_af_2026_area28.png",
@@ -15945,12 +16032,13 @@
       "height": 64
     },
     {
-      "path": "area28/MonoBehaviour-3.json",
+      "path": "area28/AreaObjectStatic.json",
       "bundleName": "area/area28",
       "sha256": "53b6307deafae8e805282822a58d2d1e6cf95f3972954fe6b632d2246445b341",
       "size": 421,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-3"
     },
     {
       "path": "area28/front-2.png",
@@ -16001,12 +16089,13 @@
       "height": null
     },
     {
-      "path": "area2_af/MonoBehaviour-5.json",
+      "path": "area2_af/AreaObjectStatic.json",
       "bundleName": "area/area2_af",
       "sha256": "af47ea0b7e85f85b4d87ce88bc53979d491cd2fd9d438e81e59abd9267ec728f",
       "size": 422,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-5"
     },
     {
       "path": "area2_af/MonoBehaviour-6.json",
@@ -16025,12 +16114,13 @@
       "height": 684
     },
     {
-      "path": "area2_af/MonoBehaviour-7.json",
+      "path": "area2_af/AreaObjectStaticView.json",
       "bundleName": "area/area2_af",
       "sha256": "7bbf8bcb2d3d51c66d3ac26fe71d0b9b04051c01ab46c99ce9df9c7fb1db34b1",
       "size": 276,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-7"
     },
     {
       "path": "area2_af/MonoBehaviour-8.json",
@@ -16169,12 +16259,13 @@
       "height": null
     },
     {
-      "path": "area2_af/MonoBehaviour-22.json",
+      "path": "area2_af/AreaIconAreaChange.json",
       "bundleName": "area/area2_af",
       "sha256": "081087cd2f9f04d72e8e1c3ba7b644e9b58a72553075aac21b57fe4554ce9f25",
       "size": 326,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-22"
     },
     {
       "path": "area2_af/monitor.png",
@@ -16225,12 +16316,13 @@
       "height": null
     },
     {
-      "path": "area2_af/MonoBehaviour-27.json",
+      "path": "area2_af/AreaSpriteRenderer.json",
       "bundleName": "area/area2_af",
       "sha256": "cf72299a40c8b41472287e8fdbeb0b043ff98b57b11db52a020b0f88f5099afd",
       "size": 529,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-27"
     },
     {
       "path": "area2_af/MonoBehaviour-28.json",
@@ -16409,12 +16501,13 @@
       "height": 512
     },
     {
-      "path": "area2_af/MonoBehaviour-42.json",
+      "path": "area2_af/AreaCameraPostParamater.json",
       "bundleName": "area/area2_af",
       "sha256": "e9c41abbed336d02017e48b511de32fad9465ab1803370641a2d452d8812fc07",
       "size": 811,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-42"
     },
     {
       "path": "area2_af/MonoBehaviour-43.json",
@@ -16441,12 +16534,13 @@
       "height": 256
     },
     {
-      "path": "area2_af/MonoBehaviour-44.json",
+      "path": "area2_af/AreaDataController.json",
       "bundleName": "area/area2_af",
       "sha256": "d24b5257facbaf0c1f154146efb3fc7b17e12ab030a59b2e09e0898d10160164",
       "size": 1394,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-44"
     },
     {
       "path": "area2_af/MonoBehaviour-45.json",
@@ -16513,12 +16607,13 @@
       "height": null
     },
     {
-      "path": "area3/MonoBehaviour-4.json",
+      "path": "area3/AreaObjectAreaItem.json",
       "bundleName": "area/area3",
       "sha256": "59015287054416434e549c927c30e6e6b714cc1530b3d37cd4a9b8f7b19886d4",
       "size": 443,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area3/MonoBehaviour-5.json",
@@ -16633,12 +16728,13 @@
       "height": 152
     },
     {
-      "path": "area3/MonoBehaviour-16.json",
+      "path": "area3/AreaIconAreaChange.json",
       "bundleName": "area/area3",
       "sha256": "5c24c7d39de1fc47368a7a6f77af6feffe9f9cac703b3e1c8ebc60d4cf753d81",
       "size": 326,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-16"
     },
     {
       "path": "area3/MonoBehaviour-17.json",
@@ -16721,12 +16817,13 @@
       "height": null
     },
     {
-      "path": "area3/MonoBehaviour-24.json",
+      "path": "area3/PanoramaAreaMultiScroller.json",
       "bundleName": "area/area3",
       "sha256": "97fcf7e18ad45f547c4acd84a93d659776b8380647e507cb2f683507d995a063",
       "size": 262,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-24"
     },
     {
       "path": "area3/MonoBehaviour-25.json",
@@ -16769,12 +16866,13 @@
       "height": 806
     },
     {
-      "path": "area3/MonoBehaviour-29.json",
+      "path": "area3/AreaDataController.json",
       "bundleName": "area/area3",
       "sha256": "383a3f7455e0e9adb3c923664a88d676f2023101328d116070f7b012cca41d32",
       "size": 1104,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-29"
     },
     {
       "path": "area3/table_set2-2.png",
@@ -16817,12 +16915,13 @@
       "height": null
     },
     {
-      "path": "area3/MonoBehaviour-32.json",
+      "path": "area3/AreaCameraPostParamater.json",
       "bundleName": "area/area3",
       "sha256": "4428e5338430c861c3f486c33d9a1ad88b91701dc954c2229a3836406c03741b",
       "size": 826,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-32"
     },
     {
       "path": "area3/tex_ui_common_03.png",
@@ -16889,12 +16988,13 @@
       "height": null
     },
     {
-      "path": "area3_af/MonoBehaviour-2.json",
+      "path": "area3_af/AreaCameraPostParamater.json",
       "bundleName": "area/area3_af",
       "sha256": "42134d68ad2d475ff3976031676d19bd548c506f61c301bc8d22a36cd0b5f24d",
       "size": 825,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area3_af/table_set1.png",
@@ -16961,20 +17061,22 @@
       "height": null
     },
     {
-      "path": "area3_af/MonoBehaviour-7.json",
+      "path": "area3_af/AreaIconAreaChange.json",
       "bundleName": "area/area3_af",
       "sha256": "f3319736e71432e394340f8ecfeef25bb0161a427b0dbf7c3bb1f11309b8648f",
       "size": 327,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-7"
     },
     {
-      "path": "area3_af/MonoBehaviour-8.json",
+      "path": "area3_af/AreaDataController.json",
       "bundleName": "area/area3_af",
       "sha256": "eb7a0bf3f044b7667413c4ad2d1df81e330c918ff8ef61c4822f0906320221e8",
       "size": 1106,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-8"
     },
     {
       "path": "area3_af/area3_afGridData.json",
@@ -16985,12 +17087,13 @@
       "height": null
     },
     {
-      "path": "area3_af/MonoBehaviour-9.json",
+      "path": "area3_af/PanoramaAreaMultiScroller.json",
       "bundleName": "area/area3_af",
       "sha256": "24f3cf4dd41172de8dc04301d52fe9f0a87da60d9ece7554b64bfb83813c7366",
       "size": 261,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-9"
     },
     {
       "path": "area3_af/MonoBehaviour-10.json",
@@ -17089,12 +17192,13 @@
       "height": null
     },
     {
-      "path": "area3_af/MonoBehaviour-20.json",
+      "path": "area3_af/AreaObjectAreaItem.json",
       "bundleName": "area/area3_af",
       "sha256": "7bb61e9a26d04ea278d48ca42c6daa60651d6e3f5ef7f86f4445f7a083c8b018",
       "size": 443,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-20"
     },
     {
       "path": "area3_af/MonoBehaviour-21.json",
@@ -17769,12 +17873,13 @@
       "height": null
     },
     {
-      "path": "area4/MonoBehaviour-39.json",
+      "path": "area4/AreaObjectAreaItem.json",
       "bundleName": "area/area4",
       "sha256": "5e6b8f3c281608392603c98a81542550034b64c595f90492dff11d099b96c911",
       "size": 443,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-39"
     },
     {
       "path": "area4/MonoBehaviour-40.json",
@@ -17817,12 +17922,13 @@
       "height": 512
     },
     {
-      "path": "area4/MonoBehaviour-43.json",
+      "path": "area4/AreaDataController.json",
       "bundleName": "area/area4",
       "sha256": "2e78ca37034710eea1851982a8da99d283b44f501ce6ff9ef308c729c59894ef",
       "size": 2041,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-43"
     },
     {
       "path": "area4/MonoBehaviour-44.json",
@@ -17993,12 +18099,13 @@
       "height": 155
     },
     {
-      "path": "area4/MonoBehaviour-56.json",
+      "path": "area4/AreaCameraPostParamater.json",
       "bundleName": "area/area4",
       "sha256": "9c97b74fce4e937a2489147090ecb55b7bcc5eb50a5c20173bb9cb111cfea785",
       "size": 814,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-56"
     },
     {
       "path": "area4/MonoBehaviour-57.json",
@@ -18177,12 +18284,13 @@
       "height": 109
     },
     {
-      "path": "area4/MonoBehaviour-67.json",
+      "path": "area4/PanoramaAreaMultiScroller.json",
       "bundleName": "area/area4",
       "sha256": "aa5dc1aa7dc4d535a4fb08a53f8a651d1d97cf3485c5a23a8f68a22a0accf6d5",
       "size": 261,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-67"
     },
     {
       "path": "area4/shelf1-2.png",
@@ -18889,12 +18997,13 @@
       "height": null
     },
     {
-      "path": "area4_af/MonoBehaviour-41.json",
+      "path": "area4_af/AreaObjectAreaItem.json",
       "bundleName": "area/area4_af",
       "sha256": "35ede13a45fad71b91e0d5d9d5af32b51eb1ebb9c25b9011c13f92d2e77add62",
       "size": 444,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-41"
     },
     {
       "path": "area4_af/MonoBehaviour-42.json",
@@ -18929,20 +19038,22 @@
       "height": null
     },
     {
-      "path": "area4_af/MonoBehaviour-45.json",
+      "path": "area4_af/AreaCameraPostParamater.json",
       "bundleName": "area/area4_af",
       "sha256": "8fbec51487b638ce4c13ac01c5f15914cb3c402586acb5eada4f7552b6b7fe6d",
       "size": 815,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-45"
     },
     {
-      "path": "area4_af/MonoBehaviour-46.json",
+      "path": "area4_af/AreaDataController.json",
       "bundleName": "area/area4_af",
       "sha256": "691a58a2dfae97be6643c17f73d055d6a18d55babe69b6f973026ef3e8ef7872",
       "size": 2048,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-46"
     },
     {
       "path": "area4_af/MonoBehaviour-47.json",
@@ -19209,12 +19320,13 @@
       "height": 512
     },
     {
-      "path": "area4_af/MonoBehaviour-63.json",
+      "path": "area4_af/PanoramaAreaMultiScroller.json",
       "bundleName": "area/area4_af",
       "sha256": "dacf5bf7675343fe639a4663ca2f92eea8f3cb21424827bcbd6beb6be47e675b",
       "size": 261,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-63"
     },
     {
       "path": "area4_af/shelf2-2.png",
@@ -19465,12 +19577,13 @@
       "height": 512
     },
     {
-      "path": "area5/MonoBehaviour-5.json",
+      "path": "area5/AreaDataController.json",
       "bundleName": "area/area5",
       "sha256": "a5e8d61d0587f17015867bf26b078fa37d5fa5cb4246b7d66e77a3c66048782c",
       "size": 1976,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-5"
     },
     {
       "path": "area5/desk3-2.png",
@@ -19537,12 +19650,13 @@
       "height": 256
     },
     {
-      "path": "area5/MonoBehaviour-10.json",
+      "path": "area5/AreaIconAreaChange.json",
       "bundleName": "area/area5",
       "sha256": "ff23fc8c06c00bbb5595990696e52b77e1ad28bb7c40c6c120c5909875583424",
       "size": 327,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-10"
     },
     {
       "path": "area5/tex_pt_ADD.png",
@@ -19745,12 +19859,13 @@
       "height": 787
     },
     {
-      "path": "area5/MonoBehaviour-26.json",
+      "path": "area5/AreaIconShop.json",
       "bundleName": "area/area5",
       "sha256": "55f1b9c016e39c88964fd1fc69ba62128f4db83500add7d5a3de3f041bba9f6b",
       "size": 254,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-26"
     },
     {
       "path": "area5/background-2.png",
@@ -19785,12 +19900,13 @@
       "height": 256
     },
     {
-      "path": "area5_ny/MonoBehaviour-2.json",
+      "path": "area5_ny/AreaIconAreaChange.json",
       "bundleName": "area/area5_ny",
       "sha256": "ec555cd6d27e8a2100305caccb223e8bf5072d6ad38bd040e2e5838f1b90722f",
       "size": 327,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-2"
     },
     {
       "path": "area5_ny/MonoBehaviour-3.json",
@@ -19849,12 +19965,13 @@
       "height": null
     },
     {
-      "path": "area5_ny/MonoBehaviour-9.json",
+      "path": "area5_ny/AreaIconShop.json",
       "bundleName": "area/area5_ny",
       "sha256": "cee83416d4785456c857a0735b875d92e1fcb847be0d3d254294da68f097c2f5",
       "size": 255,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-9"
     },
     {
       "path": "area5_ny/miku.png",
@@ -20025,12 +20142,13 @@
       "height": 314
     },
     {
-      "path": "area5_ny/MonoBehaviour-17.json",
+      "path": "area5_ny/AreaDataController.json",
       "bundleName": "area/area5_ny",
       "sha256": "923375b72b2384e16963cb7235a296946d28050a3b14dfa41236f5d5fc5c87ef",
       "size": 1971,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-17"
     },
     {
       "path": "area5_ny/MonoBehaviour-18.json",
@@ -20185,12 +20303,13 @@
       "height": null
     },
     {
-      "path": "area7/MonoBehaviour-4.json",
+      "path": "area7/AreaDataController.json",
       "bundleName": "area/area7",
       "sha256": "54bce5a78cf2450afff314915705c4a56881a1f5d87dfb407dd243bf64b0e52f",
       "size": 1034,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area7/MonoBehaviour-5.json",
@@ -20473,12 +20592,13 @@
       "height": null
     },
     {
-      "path": "area7/MonoBehaviour-37.json",
+      "path": "area7/AreaIconAreaChange.json",
       "bundleName": "area/area7",
       "sha256": "e630473f6edb9bc782f0dbfdc545ad88aa3e9a119bec166245f7d1c76ffe05f5",
       "size": 328,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-37"
     },
     {
       "path": "area7/MonoBehaviour-38.json",
@@ -20681,12 +20801,13 @@
       "height": null
     },
     {
-      "path": "area7/MonoBehaviour-53.json",
+      "path": "area7/AreaIconShop.json",
       "bundleName": "area/area7",
       "sha256": "d21063bc2bb8afdabd76164871838a70390afd5c94a57c4821a8466fe54a8bd6",
       "size": 254,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-53"
     },
     {
       "path": "area7/background-2.png",
@@ -21121,12 +21242,13 @@
       "height": null
     },
     {
-      "path": "area7_ny/MonoBehaviour-35.json",
+      "path": "area7_ny/AreaDataController.json",
       "bundleName": "area/area7_ny",
       "sha256": "e9ea4dae47e3faa11cc71573f534bbc535738fcee20c5a826a9b8063b2079999",
       "size": 1032,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-35"
     },
     {
       "path": "area7_ny/MonoBehaviour-36.json",
@@ -21297,12 +21419,13 @@
       "height": null
     },
     {
-      "path": "area7_ny/MonoBehaviour-50.json",
+      "path": "area7_ny/AreaIconAreaChange.json",
       "bundleName": "area/area7_ny",
       "sha256": "e6540b741dff3d97ec518da4792dcf725b728073bf2ec61b32b1a3f646fc51cf",
       "size": 327,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-50"
     },
     {
       "path": "area7_ny/MonoBehaviour-51.json",
@@ -21313,12 +21436,13 @@
       "height": null
     },
     {
-      "path": "area7_ny/MonoBehaviour-52.json",
+      "path": "area7_ny/AreaIconShop.json",
       "bundleName": "area/area7_ny",
       "sha256": "5341ba8c8eda99968a64f863dc71d8c3c9337c7c5a69b6c0735dc19a9d34e0d4",
       "size": 254,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-52"
     },
     {
       "path": "area7_ny/MonoBehaviour-53.json",
@@ -21369,12 +21493,13 @@
       "height": null
     },
     {
-      "path": "area8/MonoBehaviour.json",
+      "path": "area8/AreaObjectStaticView.json",
       "bundleName": "area/area8",
       "sha256": "1aac2042bb76e2486eca9abb5b24f42544adb90202c2c592099f43a164e169ef",
       "size": 276,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour"
     },
     {
       "path": "area8/tex_sekai_aura_01.png",
@@ -21433,12 +21558,13 @@
       "height": null
     },
     {
-      "path": "area8/MonoBehaviour-5.json",
+      "path": "area8/AreaDataController.json",
       "bundleName": "area/area8",
       "sha256": "09c9e545576424911e0209cb39e46024f083ae72915e48fc2e531c7b2d4fe1c7",
       "size": 1012,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-5"
     },
     {
       "path": "area8/MonoBehaviour-6.json",
@@ -21489,12 +21615,13 @@
       "height": 512
     },
     {
-      "path": "area8/MonoBehaviour-10.json",
+      "path": "area8/AreaIconAreaChange.json",
       "bundleName": "area/area8",
       "sha256": "51ba0b3218605213971675828d4d349cda3fadad3adc41ec4d41b45a89846a15",
       "size": 327,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-10"
     },
     {
       "path": "area8/bg-2.png",
@@ -21513,20 +21640,22 @@
       "height": null
     },
     {
-      "path": "area8/MonoBehaviour-12.json",
+      "path": "area8/AreaIconShop.json",
       "bundleName": "area/area8",
       "sha256": "4aac4cd99e560ba98d8063021ca2f8890dcf132474ce0978714faac594709040",
       "size": 254,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-12"
     },
     {
-      "path": "area8/MonoBehaviour-13.json",
+      "path": "area8/AreaGridCreator.json",
       "bundleName": "area/area8",
       "sha256": "a25d9f0f3f407c917994f8848481eec72846b466ee1e9ed5ac0f2a203f9ee9d7",
       "size": 375,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-13"
     },
     {
       "path": "area8/miku-2.png",
@@ -21577,12 +21706,13 @@
       "height": 64
     },
     {
-      "path": "area8/MonoBehaviour-14.json",
+      "path": "area8/AreaSpriteRenderer.json",
       "bundleName": "area/area8",
       "sha256": "f79b0315e3ac9a94f803cf1169d20f7c1ff1ffed62ee497b7307ce5506ec94e8",
       "size": 530,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-14"
     },
     {
       "path": "area8/MonoBehaviour-15.json",
@@ -21601,12 +21731,13 @@
       "height": null
     },
     {
-      "path": "area8/MonoBehaviour-17.json",
+      "path": "area8/AreaObjectStatic.json",
       "bundleName": "area/area8",
       "sha256": "0cbd6c49e87840bb95398da4ebd43669f3d2da0b453f4f10a4caa69a1a3cfa2f",
       "size": 421,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-17"
     },
     {
       "path": "area8_ny/tex_sekai_01.png",
@@ -21649,12 +21780,13 @@
       "height": 512
     },
     {
-      "path": "area8_ny/MonoBehaviour-4.json",
+      "path": "area8_ny/AreaObjectStatic.json",
       "bundleName": "area/area8_ny",
       "sha256": "09c3d304939d46b03993ddb4fe8ae6d564c44b6a652f23170a8cd46ba9d83535",
       "size": 422,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area8_ny/tex_sekai_02.png",
@@ -21665,12 +21797,13 @@
       "height": 128
     },
     {
-      "path": "area8_ny/MonoBehaviour-5.json",
+      "path": "area8_ny/AreaObjectStaticView.json",
       "bundleName": "area/area8_ny",
       "sha256": "4497afafda9c773c232792a4a6aed2d3b44149c33eb4ede53583b968109bc8fb",
       "size": 276,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-5"
     },
     {
       "path": "area8_ny/GridData.json",
@@ -21681,12 +21814,13 @@
       "height": null
     },
     {
-      "path": "area8_ny/MonoBehaviour-6.json",
+      "path": "area8_ny/AreaGridCreator.json",
       "bundleName": "area/area8_ny",
       "sha256": "ed32230e032598ff11ad0923e3b881bac7b7d88c73a4ec65b569e15e4b31443c",
       "size": 376,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-6"
     },
     {
       "path": "area8_ny/MonoBehaviour-7.json",
@@ -21737,12 +21871,13 @@
       "height": 111
     },
     {
-      "path": "area8_ny/MonoBehaviour-10.json",
+      "path": "area8_ny/AreaDataController.json",
       "bundleName": "area/area8_ny",
       "sha256": "49e91dfbca52cdc40d598ebacc4d680134a05b5a5b33fb15d9aa3e93cbc5998e",
       "size": 1032,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-10"
     },
     {
       "path": "area8_ny/MonoBehaviour-11.json",
@@ -21753,12 +21888,13 @@
       "height": null
     },
     {
-      "path": "area8_ny/MonoBehaviour-12.json",
+      "path": "area8_ny/AreaIconAreaChange.json",
       "bundleName": "area/area8_ny",
       "sha256": "35b75aa53106d83cc00cead3e67b66fb665b7f6630513a2b4165b63311f2c15a",
       "size": 328,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-12"
     },
     {
       "path": "area8_ny/tex_common_tri_01.png",
@@ -21825,12 +21961,13 @@
       "height": 512
     },
     {
-      "path": "area8_ny/MonoBehaviour-16.json",
+      "path": "area8_ny/AreaSpriteRenderer.json",
       "bundleName": "area/area8_ny",
       "sha256": "9ed078453a65cf68d8be029274373701f4d7008c1b7e649f16b80c8a45f616f4",
       "size": 530,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-16"
     },
     {
       "path": "area8_ny/Default-ParticleSystem.png",
@@ -21849,12 +21986,13 @@
       "height": 970
     },
     {
-      "path": "area8_ny/MonoBehaviour-17.json",
+      "path": "area8_ny/AreaIconShop.json",
       "bundleName": "area/area8_ny",
       "sha256": "22d62797a78f385f27068c232bf9fac7fe5268f221b4d677b427005c1b3a8441",
       "size": 255,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-17"
     },
     {
       "path": "area8_ny/tex_ui_common_03-2.png",
@@ -21961,12 +22099,13 @@
       "height": 239
     },
     {
-      "path": "area9/MonoBehaviour-4.json",
+      "path": "area9/AreaIconAreaChange.json",
       "bundleName": "area/area9",
       "sha256": "30ec9499e173d2b049616c692d57edb44e378431e80d6dd452f9fc1aa1f36e44",
       "size": 326,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-4"
     },
     {
       "path": "area9/MonoBehaviour-5.json",
@@ -22057,20 +22196,22 @@
       "height": null
     },
     {
-      "path": "area9/MonoBehaviour-12.json",
+      "path": "area9/AreaIconShop.json",
       "bundleName": "area/area9",
       "sha256": "680d1e3febbd307ab87deb5b7e2517ee0893e62f251f70e27c61255a3a9dc891",
       "size": 254,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-12"
     },
     {
-      "path": "area9/MonoBehaviour-13.json",
+      "path": "area9/AreaGridCreator.json",
       "bundleName": "area/area9",
       "sha256": "79d7bdc4b161e7d5c4356e49f3c6f49e1bb52ba972dcdd09147fee6c80a8a6e2",
       "size": 375,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-13"
     },
     {
       "path": "area9/MonoBehaviour-14.json",
@@ -22081,12 +22222,13 @@
       "height": null
     },
     {
-      "path": "area9/MonoBehaviour-15.json",
+      "path": "area9/AreaDataController.json",
       "bundleName": "area/area9",
       "sha256": "299ffedcbb5cffd58752695493d0dce2abddf56c09d6dde5d04e861a21cffce2",
       "size": 2255,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-15"
     },
     {
       "path": "area9/MonoBehaviour-16.json",
@@ -22481,12 +22623,13 @@
       "height": 970
     },
     {
-      "path": "area9_ny/MonoBehaviour-7.json",
+      "path": "area9_ny/AreaIconAreaChange.json",
       "bundleName": "area/area9_ny",
       "sha256": "3ae53b2f415492adca13ac1ecc05be835edd80fe48f308609993f5b374d3bbc4",
       "size": 328,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-7"
     },
     {
       "path": "area9_ny/GridData.json",
@@ -22545,12 +22688,13 @@
       "height": 970
     },
     {
-      "path": "area9_ny/MonoBehaviour-11.json",
+      "path": "area9_ny/AreaIconShop.json",
       "bundleName": "area/area9_ny",
       "sha256": "b4ca1899de805039e1eb670f690ffeed29d37ab0d266a8fa474aed4ea6c04429",
       "size": 254,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-11"
     },
     {
       "path": "area9_ny/tex_area_balloon_01.png",
@@ -22801,12 +22945,13 @@
       "height": 512
     },
     {
-      "path": "area9_ny/MonoBehaviour-21.json",
+      "path": "area9_ny/AreaDataController.json",
       "bundleName": "area/area9_ny",
       "sha256": "0a33f917e9f3dd176a937d6c81a736fad4d661cf2a7c3f3f453dd42ff384638a",
       "size": 2260,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-21"
     },
     {
       "path": "area9_ny/aurora-2.png",
@@ -22881,12 +23026,13 @@
       "height": 623
     },
     {
-      "path": "area9_ny/MonoBehaviour-24.json",
+      "path": "area9_ny/AreaGridCreator.json",
       "bundleName": "area/area9_ny",
       "sha256": "78079def4ba7c4af536186ee868365495d1aed536243d1f89fd461936f824416",
       "size": 375,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-24"
     },
     {
       "path": "area9_ny/tex_area_crystal_01.png",
@@ -23305,12 +23451,13 @@
       "height": null
     },
     {
-      "path": "area_decoration/flower_bed_2701/MonoBehaviour-6.json",
+      "path": "area_decoration/flower_bed_2701/AreaObjectAreaDecorationView.json",
       "bundleName": "area/area_decoration/flower_bed_2701",
       "sha256": "a93af84514f7ecc44bc5607e64bfdc0c42f13cea18b3c8e54f6de72b78c31050",
       "size": 216,
       "width": null,
-      "height": null
+      "height": null,
+      "sourceName": "MonoBehaviour-6"
     },
     {
       "path": "area_decoration/flower_bed_2701/sd_area_decoration_flower_bed_2701_back.png",
